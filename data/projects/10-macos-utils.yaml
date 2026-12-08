@@ -41,6 +41,11 @@ items:
     description: Control the volume of Apple Music, Spotify, Doppler, Swinsian, and your display with your keyboard's volume keys. When one of these players is playing, the volume keys change its volume; otherwise, they change the system volume. AirPlay speakers follow the music app's volume, not the Mac's system volume, so this is the way to set their volume from the keyboard. Display volume goes through [BetterDisplay](https://github.com/waydabber/BetterDisplay) or [Lunar](https://github.com/alin23/Lunar). Notarized; supports Ventura and newer, and installs with `brew install --cask volume-control`.
     ranking: 1
 
+  - title: WireGuard Fork for macOS
+    link: https://github.com/alberti42/wireguard-apple
+    description: A fork of [WireGuard for iOS and macOS](https://git.zx2c4.com/wireguard-apple), continued for macOS from upstream version 1.0.16, the last upstream commit. It runs a WireGuard tunnel inside another VPN, for example a full-tunnel eduVPN, and several tunnels at the same time. The VPN is a system extension, which Apple requires for a VPN distributed outside the App Store. Signed with Developer ID and notarized; every release ZIP is built by GitHub Actions from a tagged commit, with a build provenance attestation. Releases are betas while the name of the project is not defined yet.
+    ranking: 1
+
   - title: iTunes Volume Control
     link: https://github.com/alberti42/iTunes-Volume-Control
     description: The app is discontinued and superceded by Volume Control. The reason is that iTunes does no longer exist in recent macOS versions. Also, the newer app, Volume Control, is no longer restricted to Apple Music. It also works with Spotify and a few other music players.
