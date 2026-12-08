@@ -1,0 +1,15 @@
+# Rendered by layouts/_shortcodes/projects.html on /projects/.
+# To add a project, append an entry to `items` below.
+
+title: Projects I Maintain
+weight: 5
+intro: I love these two projects, and I am proud to be one of their co-maintainers.
+
+items:
+  - title: LTeX+ Language Server
+    link: https://github.com/ltex-plus/ltex-ls-plus
+    description: LSP language server for [LanguageTool](https://languagetool.org/) with support for LaTeX, Markdown, and others.
+
+  - title: Zinit
+    link: https://github.com/zdharma-continuum/zinit
+    description: Flexible and fast ZSH plugin manager, maintained by the zdharma-continuum community.
